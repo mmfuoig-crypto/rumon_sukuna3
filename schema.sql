@@ -1,0 +1,33 @@
+PRAGMA foreign_keys = ON;
+CREATE TABLE IF NOT EXISTS developers (
+ id TEXT PRIMARY KEY CHECK(length(id)=6), name TEXT NOT NULL, password_hash TEXT NOT NULL,
+ role TEXT NOT NULL DEFAULT 'developer' CHECK(role IN ('primary','developer')),
+ active INTEGER NOT NULL DEFAULT 1, created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE IF NOT EXISTS customers (
+ id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL, phone TEXT NOT NULL UNIQUE,
+ email TEXT, game_name TEXT NOT NULL, game_id TEXT NOT NULL, password_hash TEXT NOT NULL,
+ active INTEGER NOT NULL DEFAULT 1, created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE IF NOT EXISTS sessions (
+ token_hash TEXT PRIMARY KEY, user_type TEXT NOT NULL CHECK(user_type IN ('developer','customer')),
+ user_id TEXT NOT NULL, expires_at INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS products (
+ id INTEGER PRIMARY KEY AUTOINCREMENT, game TEXT NOT NULL DEFAULT 'freefire',
+ category TEXT NOT NULL, name TEXT NOT NULL, price REAL NOT NULL CHECK(price>=0),
+ currency TEXT NOT NULL DEFAULT 'EGP', image_data TEXT, purchase_limit INTEGER NOT NULL DEFAULT 1, enabled INTEGER NOT NULL DEFAULT 1,
+ sort_order INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE IF NOT EXISTS orders (
+ id INTEGER PRIMARY KEY AUTOINCREMENT, customer_id INTEGER, customer_name TEXT NOT NULL,
+ phone TEXT NOT NULL, game TEXT NOT NULL DEFAULT 'freefire', game_id TEXT NOT NULL,
+ game_name TEXT NOT NULL, product_id INTEGER, product_name TEXT NOT NULL, price REAL NOT NULL,
+ status TEXT NOT NULL DEFAULT 'pending' CHECK(status IN ('pending','done','failed')),
+ note TEXT, created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE IF NOT EXISTS support_messages (
+ id INTEGER PRIMARY KEY AUTOINCREMENT, customer_phone TEXT NOT NULL, customer_name TEXT NOT NULL,
+ subject TEXT NOT NULL, body TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'open',
+ admin_reply TEXT, created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

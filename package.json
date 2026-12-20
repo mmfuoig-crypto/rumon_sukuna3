@@ -1,0 +1,12 @@
+{
+  "name": "ryomen-store",
+  "version": "9.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 migrations apply ryomen-store-db --remote",
+    "db:seed:demo": "wrangler d1 execute ryomen-store-db --remote --file=./seed-demo.sql"
+  },
+  "devDependencies": { "wrangler": "^4.173.1" }
+}

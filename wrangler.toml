@@ -1,0 +1,14 @@
+name = "ryomen-store"
+main = "src/index.js"
+compatibility_date = "2026-12-19"
+workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ryomen-store-db"
+database_id = "6bcd9b34-a2af-4b6b-a9ff-ca87984f8732"
+migrations_dir = "migrations"

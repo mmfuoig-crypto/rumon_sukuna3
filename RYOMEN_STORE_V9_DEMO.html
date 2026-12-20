@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06110c"><meta name="description" content="RYOMEN STORE — متجر شحن Free Fire">
+<title>RYOMEN STORE | متجر شحن فري فاير</title>
+<style>
+:root{--bg:#06110c;--panel:#0c1b13;--panel2:#10251a;--line:#214d35;--green:#5cff98;--mint:#b7ffd0;--text:#f2fff5;--muted:#91ac99;--gold:#ffd77a;--red:#ff7d8e;--shadow:0 18px 55px #0008}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#155332 0,transparent 42%),linear-gradient(180deg,#06130c,#030906 80%);color:var(--text);font-family:system-ui,Tahoma,Arial;min-height:100vh;padding:0 0 calc(92px + env(safe-area-inset-bottom))}
+button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.wrap{width:min(100%,760px);margin:auto;padding:0 15px}.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0 10px}.logo{font-weight:1000;letter-spacing:1.7px;color:var(--green);font-size:23px;text-shadow:0 0 24px #4cff8b55}.status{font-size:11px;color:var(--mint);border:1px solid #286343;background:#0d291a;padding:6px 10px;border-radius:99px}
+.hero{position:relative;overflow:hidden;border:1px solid #276344;border-radius:28px;padding:25px 22px;margin:10px 0 18px;background:radial-gradient(circle at 85% 10%,#24754688,transparent 42%),linear-gradient(135deg,#143d25,#0a1c12 72%);box-shadow:var(--shadow)}
+.hero:after{content:"✦";position:absolute;left:24px;top:4px;font-size:100px;color:#a4ffc31a;transform:rotate(15deg)}.hero .eyebrow{color:var(--mint);font-size:12px;font-weight:800}.hero h1{font-size:27px;line-height:1.35;margin:9px 0}.hero p{color:#c3dccb;font-size:13px;line-height:1.8;margin:0;max-width:470px}.hero-actions{display:flex;gap:9px;margin-top:17px;flex-wrap:wrap}
+.btn{border:0;border-radius:14px;padding:12px 17px;font-weight:800}.btn-main{background:linear-gradient(110deg,#a0ffbd,#35df79);color:#062311;box-shadow:0 8px 25px #3be77b30}.btn-soft{background:#0b2115;color:var(--mint);border:1px solid #34744b}.btn-danger{background:#3a1720;color:#ffbdc6;border:1px solid #7c3443}.btn-small{padding:8px 11px;border-radius:10px;font-size:12px}
+.panel{background:linear-gradient(145deg,#10251a,#09170f);border:1px solid var(--line);border-radius:22px;padding:18px;margin:13px 0;box-shadow:var(--shadow)}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}.panel h2{font-size:18px;margin:0}.muted{color:var(--muted)}.small{font-size:12px;line-height:1.7}.hidden{display:none!important}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.game-tile{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid #286342;border-radius:17px;background:#0b2014;text-align:right;color:var(--text)}.game-icon{width:45px;height:45px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#245f39,#0c2415);font-size:23px}.game-tile strong{display:block}.game-tile small{color:var(--muted);font-size:11px}
+.field{margin:12px 0}.field label{display:block;color:#c0d9c8;font-size:12px;margin:0 0 7px}.field input,.field textarea,.field select{width:100%;background:#06120b;border:1px solid #2a573b;color:#f5fff7;border-radius:13px;padding:13px 14px;min-height:48px}.field textarea{min-height:95px;resize:vertical}.field input::placeholder,.field textarea::placeholder{color:#698373}.pw{display:flex;gap:8px}.pw input{flex:1;min-width:0}.pw button{background:#153822;color:var(--mint);border:1px solid #2e7048;border-radius:12px;padding:0 12px}
+.row{display:flex;gap:9px;flex-wrap:wrap}.row>*{flex:1;min-width:130px}.tabs{display:flex;gap:7px;overflow:auto;padding:3px 0 8px;scrollbar-width:thin}.tabs button{white-space:nowrap;background:#0b1e13;color:#c3deca;border:1px solid #28563b;border-radius:12px;padding:10px 13px;font-size:12px}.tabs button.active{background:#1b5834;border-color:var(--green);color:white;box-shadow:0 0 18px #4df58c20}
+.product{display:flex;align-items:center;gap:11px;background:#091a10;border:1px solid #214d35;border-radius:15px;padding:11px;margin:9px 0}.product-icon{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#245d39,#102518);font-size:21px}.product-icon img{width:100%;height:100%;object-fit:cover;border-radius:12px}.product-info{flex:1;min-width:0}.product-info strong{font-size:14px;display:block}.product-info small{font-size:11px;color:var(--muted)}.price{font-weight:900;color:var(--green);white-space:nowrap}.product .btn{flex:none}
+.pill{font-size:10px;padding:5px 8px;border-radius:99px;background:#173b25;color:#baffce;border:1px solid #2c6742}.notice{padding:12px;border:1px dashed #386b4b;border-radius:13px;background:#0a1c11;color:#c1ddc9;font-size:12px;line-height:1.8}.message{padding:11px 13px;border-radius:12px;margin:10px 0;font-size:13px}.error{background:#391821;color:#ffc1ca}.success{background:#10331e;color:#b8ffce}.order{border:1px solid #2a583d;background:#0a1a10;border-radius:14px;padding:13px;margin:9px 0}.order-top{display:flex;justify-content:space-between;gap:8px;align-items:center}.order strong{color:var(--mint)}.empty{text-align:center;color:var(--muted);padding:28px 10px}
+.bottom{position:fixed;z-index:20;bottom:0;left:0;right:0;background:#07130df2;border-top:1px solid #244b34;backdrop-filter:blur(18px);padding:8px 8px calc(8px + env(safe-area-inset-bottom));display:flex;justify-content:center}.bottom-inner{width:min(100%,760px);display:grid;grid-template-columns:repeat(5,1fr);gap:3px}.navbtn{background:transparent;border:0;color:#9ab5a1;padding:6px 2px;border-radius:12px;font-size:10px;display:grid;justify-items:center;gap:3px}.navbtn span{font-size:19px}.navbtn.active{background:#153c24;color:var(--green)}
+.auth-grid{display:grid;grid-template-columns:1fr;gap:10px}.foot{text-align:center;color:#668071;font-size:10px;padding:20px 0 5px}
+@media(min-width:600px){.hero{padding:34px}.hero h1{font-size:34px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.auth-grid{grid-template-columns:1fr 1fr}}
+</style></head>
+<body>
+<div class="wrap">
+<header class="top"><div class="logo">RYOMEN STORE</div><div class="status">● نسخة تجريبية محلية</div></header>
+<section class="hero" id="hero">
+<div class="eyebrow">متجر شحن الألعاب • سريع وبسيط</div>
+<h1>اشحن جواهرك،<br>وخليك جاهز للمعركة.</h1>
+<p>اختار الباقة المناسبة، اكتب بيانات اللاعب، وابعت طلبك. تقدر تتابع حالة الطلب من حسابك.</p>
+<div class="hero-actions"><button class="btn btn-main" onclick="document.getElementById('authPanel').scrollIntoView({behavior:'smooth'})">ابدأ الآن</button><button class="btn btn-soft" onclick="showCustomerTab('gems')">شوف الباقات</button></div>
+</section>
+
+<section class="panel" id="authPanel">
+<div class="panel-head"><h2>حسابك في ريومن ستور</h2><span class="pill">دخول موحّد</span></div>
+<div class="auth-grid">
+<div>
+<h3 style="font-size:14px;margin:0 0 8px">إنشاء حساب جديد</h3>
+<div class="field"><label>اسم المستخدم</label><input id="regName" placeholder="اكتب اسمك"></div>
+<div class="field"><label>رقم واتساب</label><input id="regPhone" inputmode="tel" placeholder="2010xxxxxxxx"></div>
+<div class="field"><label>البريد الإلكتروني (اختياري)</label><input id="regEmail" type="email" placeholder="name@example.com"></div>
+<div class="field"><label>اسم اللاعب داخل فري فاير</label><input id="regGameName" placeholder="اسم الحساب داخل اللعبة"></div>
+<div class="field"><label>Player ID</label><input id="regGameId" inputmode="numeric" placeholder="معرّف اللاعب"></div>
+<div class="field"><label>كلمة المرور</label><div class="pw"><input id="regPassword" type="password" autocomplete="new-password" placeholder="6 أحرف على الأقل"><button data-toggle="regPassword">إظهار</button></div></div>
+<button class="btn btn-main" style="width:100%" id="registerBtn">إنشاء الحساب</button>
+</div>
+<div>
+<h3 style="font-size:14px;margin:0 0 8px">تسجيل الدخول</h3>
+<div class="field"><label>رقم واتساب أو رقم المطور (6 أرقام)</label><input id="loginIdentifier" inputmode="tel" autocomplete="username" placeholder="رقم الهاتف / رقم المطور"></div>
+<div class="field"><label>كلمة المرور</label><div class="pw"><input id="loginPassword" type="password" autocomplete="current-password"><button data-toggle="loginPassword">إظهار</button></div></div>
+<button class="btn btn-main" style="width:100%" id="loginBtn">دخول إلى المتجر</button>
+<div id="authMessage" aria-live="polite"></div>
+<div class="notice" style="margin-top:13px">الدخول موحّد: النظام يحدد تلقائياً هل الحساب عميل أم مطور. حسابات المطورين التجريبية تعمل على هذا الجهاز فقط.</div>
+</div></div>
+</section>
+
+<section id="customerArea" class="hidden">
+<section class="panel"><div class="panel-head"><div><div class="muted small">أهلاً بيك</div><h2 id="customerHello">حسابي</h2></div><span class="pill">Free Fire</span></div>
+<div class="tabs" id="customerTabs">
+<button data-ctab="gems" class="active">💎 الجواهر</button><button data-ctab="memberships">👑 العضويات</button><button data-ctab="upgrade">🎁 حزم الترقية</button><button data-ctab="done">✅ عمليات تمت</button><button data-ctab="failed">❌ عمليات لم تتم</button><button data-ctab="account">🛠 خدمات الحساب</button><button data-ctab="support">💬 الدعم</button>
+</div><div id="customerPanel"></div>
+<button class="btn btn-soft" id="customerLogout" style="width:100%;margin-top:14px">تسجيل الخروج</button></section>
+</section>
+
+<section id="developerArea" class="hidden">
+<section class="panel"><div class="panel-head"><div><div class="muted small">مساحة العمل</div><h2>لوحة إدارة المتجر</h2></div><span class="pill" id="developerRole">مطور</span></div>
+<p class="small muted" id="developerHello"></p>
+<div class="tabs" id="developerTabs"><button data-dtab="orders" class="active">📦 الطلبات</button><button data-dtab="products">💎 المنتجات</button><button data-dtab="customers">👥 العملاء</button><button data-dtab="support">💬 الدعم</button><button data-dtab="developers">🛡 المطورون</button><button data-dtab="settings">⚙ الإعدادات</button></div>
+<div id="developerPanel"></div>
+<button class="btn btn-soft" id="developerLogout" style="width:100%;margin-top:14px">تسجيل الخروج</button></section>
+</section>
+<div class="foot">RYOMEN STORE • واجهة تجريبية — لا تنفّذ شحناً أو تحصيل أموال حقيقياً</div>
+</div>
+
+<nav class="bottom hidden" id="bottomNav"><div class="bottom-inner">
+<button class="navbtn active" data-nav="gems"><span>💎</span>الجواهر</button>
+<button class="navbtn" data-nav="memberships"><span>👑</span>العضويات</button>
+<button class="navbtn" data-nav="done"><span>✓</span>تمت</button>
+<button class="navbtn" data-nav="failed"><span>×</span>لم تتم</button>
+<button class="navbtn" data-nav="account"><span>⚙</span>خدماتي</button>
+</div></nav>
+
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const DEMO_ACCOUNTS={
+ "999999":{password:"ahmed.net",role:"primary",name:"المطور الأساسي"},
+ "222222":{password:"demo222222",role:"developer",name:"مطور تجريبي 1"},
+ "666666":{password:"demo666666",role:"developer",name:"مطور تجريبي 2"},
+ "333333":{password:"demo333333",role:"developer",name:"مطور تجريبي 3"}
+};
+const initialProducts=[
+ {id:1,category:"gems",name:"50 جوهرة",price:35,enabled:true,icon:"💎"},
+ {id:2,category:"gems",name:"100 جوهرة",price:65,enabled:true,icon:"💎"},
+ {id:3,category:"gems",name:"200 جوهرة",price:120,enabled:true,icon:"💎"},
+ {id:4,category:"gems",name:"300 جوهرة",price:165,enabled:true,icon:"💎"},
+ {id:5,category:"gems",name:"500 جوهرة",price:270,enabled:true,icon:"💎"},
+ {id:6,category:"gems",name:"1000 جوهرة",price:550,enabled:true,icon:"💎"},
+ {id:7,category:"gems",name:"2200 جوهرة",price:1100,enabled:true,icon:"💎"},
+ {id:8,category:"memberships",name:"عضوية أسبوعية مخفّضة",price:30,enabled:true,icon:"👑"},
+ {id:9,category:"memberships",name:"عضوية أسبوعية",price:80,enabled:true,icon:"👑"},
+ {id:10,category:"memberships",name:"عضوية شهرية",price:600,enabled:true,icon:"👑"},
+ {id:11,category:"account",name:"تغيير ID",price:50,enabled:true,icon:"🛠"},
+ {id:12,category:"account",name:"تغيير اللعبة",price:50,enabled:true,icon:"🎮"},
+ {id:13,category:"account",name:"خدمات الحساب",price:50,enabled:true,icon:"🔧"}
+];
+let currentCustomer=null,currentDeveloper=null;
+const get=(k,d=[])=>{try{return JSON.parse(localStorage.getItem("ryomen8_"+k))??d}catch{return d}};
+const put=(k,v)=>localStorage.setItem("ryomen8_"+k,JSON.stringify(v));
+const products=()=>get("products",initialProducts);
+const setMsg=(s,type="error")=>{const el=$("authMessage");el.className="message "+type;el.textContent=s};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-toggle]");if(b){const i=$(b.dataset.toggle),show=i.type==="password";i.type=show?"text":"password";b.textContent=show?"إخفاء":"إظهار"}});
+$("registerBtn").onclick=()=>{
+ const u={name:$("regName").value.trim(),phone:$("regPhone").value.trim(),email:$("regEmail").value.trim(),gameName:$("regGameName").value.trim(),gameId:$("regGameId").value.trim(),password:$("regPassword").value};
+ if(!u.name||!/^[0-9+]{8,16}$/.test(u.phone)||!u.gameName||!u.gameId||u.password.length<6)return setMsg("راجع الاسم ورقم واتساب وبيانات اللعبة وكلمة المرور.");
+ if(u.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(u.email))return setMsg("صيغة البريد الإلكتروني غير صحيحة.");
+ const users=get("users");if(users.some(x=>x.phone===u.phone))return setMsg("رقم الهاتف مسجل بالفعل.");
+ users.push(u);put("users",users);currentCustomer=u;enterCustomer();
+};
+$("loginBtn").onclick=()=>{
+ const id=$("loginIdentifier").value.trim(),pw=$("loginPassword").value;
+ // Correct six-digit matcher: one slash in the actual regular expression.
+ if(/^\d{6}$/.test(id)){
+  const a=DEMO_ACCOUNTS[id];if(!a||a.password!==pw||get("disabledDevs",[]).includes(id))return setMsg("رقم المطور أو كلمة المرور غير صحيحة.");
+  currentDeveloper={id,...a};$("authPanel").classList.add("hidden");$("hero").classList.add("hidden");$("developerArea").classList.remove("hidden");$("developerRole").textContent=a.role==="primary"?"المطور الأساسي":"مطور";$("developerHello").textContent="أهلاً "+a.name+" — صلاحياتك حسب دورك.";showDeveloperTab("orders");window.scrollTo(0,0);return;
+ }
+ const u=get("users").find(x=>x.phone===id&&x.password===pw);if(!u)return setMsg("رقم الهاتف أو كلمة المرور غير صحيحة.");currentCustomer=u;enterCustomer();
+};
+function enterCustomer(){$("authPanel").classList.add("hidden");$("hero").classList.add("hidden");$("customerArea").classList.remove("hidden");$("bottomNav").classList.remove("hidden");$("customerHello").textContent=currentCustomer.name;showCustomerTab("gems");window.scrollTo(0,0)}
+function orderStatus(s){return s==="done"?"مكتمل":s==="failed"?"لم تتم":"قيد المراجعة"}
+function showCustomerTab(tab){
+ document.querySelectorAll("[data-ctab]").forEach(b=>b.classList.toggle("active",b.dataset.ctab===tab));
+ document.querySelectorAll("[data-nav]").forEach(b=>b.classList.toggle("active",b.dataset.nav===tab));
+ const panel=$("customerPanel"),orders=get("orders").filter(o=>o.phone===currentCustomer?.phone);
+ if(tab==="gems"||tab==="memberships"||tab==="upgrade"||tab==="account"){
+  const category=tab==="gems"?"gems":tab==="memberships"?"memberships":tab==="account"?"account":"upgrade";
+  const list=products().filter(p=>p.enabled&&p.category===category);
+  panel.innerHTML=(list.length?list.map(p=>`<div class="product"><div class="product-icon">${p.imageData?`<img src="${p.imageData}" alt="">`:(p.icon||"💎")}</div><div class="product-info"><strong>${esc(p.name)}</strong><small>${category==="account"?"خدمة حساب":"شحن مباشر بعد مراجعة الطلب"}</small></div><div class="price">${Number(p.price).toLocaleString("en")} ج</div><button class="btn btn-main btn-small" data-buy="${p.id}">اطلب</button></div>`).join(""):'<div class="empty">لا توجد باقات في هذا القسم حالياً.</div>')+
+  '<div class="notice">بعد إرسال الطلب، سيظهر في قسم الطلبات بحالة «قيد المراجعة». لا تحول أي مبلغ إلا بعد تأكيد بيانات الدفع من إدارة المتجر.</div>';
+ }else if(tab==="done"||tab==="failed"){
+  const arr=orders.filter(o=>tab==="done"?o.status==="done":o.status!=="done");
+  panel.innerHTML=arr.length?arr.map(orderCard).join(""):'<div class="empty">لا توجد عمليات '+(tab==="done"?"مكتملة":"لم تتم")+' حتى الآن.</div>';
+ }else if(tab==="support"){
+  panel.innerHTML='<h3>مركز الدعم</h3><div class="field"><label>موضوع الرسالة</label><input id="supportSubject" placeholder="مثلاً: طلب تعديل السعر"></div><div class="field"><label>رسالتك</label><textarea id="supportBody" placeholder="اكتب طلبك أو استفسارك"></textarea></div><button class="btn btn-main" id="sendSupport">إرسال للدعم</button><div id="supportHistory"></div>';
+  $("sendSupport").onclick=()=>{const s=$("supportSubject").value.trim(),b=$("supportBody").value.trim();if(!s||!b)return alert("اكتب الموضوع والرسالة");const arr=get("support");arr.unshift({id:Date.now(),phone:currentCustomer.phone,name:currentCustomer.name,subject:s,body:b,status:"open",reply:""});put("support",arr);alert("تم إرسال الرسالة محلياً للدعم.");showCustomerTab("support")};
+  $("supportHistory").innerHTML=get("support").filter(x=>x.phone===currentCustomer.phone).map(x=>`<div class="order"><b>${esc(x.subject)}</b><p class="small">${esc(x.body)}</p><span class="pill">${x.reply?"تم الرد":"بانتظار الرد"}</span>${x.reply?`<p>${esc(x.reply)}</p>`:""}</div>`).join("");
+ }
+}
+function orderCard(o){return `<div class="order"><div class="order-top"><strong>#${o.id}</strong><span class="pill">${orderStatus(o.status)}</span></div><p>${esc(o.product)} — ${Number(o.price).toLocaleString("en")} ج</p><small class="muted">Player ID: ${esc(o.gameId)} • ${esc(o.gameName)}</small>${o.shipmentProof?`<img src="${o.shipmentProof}" alt="إثبات الشحن" style="display:block;width:100%;max-height:320px;object-fit:contain;margin-top:10px;border-radius:12px"><p class="small">${esc(o.shipmentMessage||"تم شحن طلبك")}</p>`:""}</div>`}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+$("customerTabs").onclick=e=>{const b=e.target.closest("[data-ctab]");if(b)showCustomerTab(b.dataset.ctab)};
+$("bottomNav").onclick=e=>{const b=e.target.closest("[data-nav]");if(b)showCustomerTab(b.dataset.nav)};
+$("customerPanel").onclick=e=>{const b=e.target.closest("[data-buy]");if(!b)return;const p=products().find(x=>x.id===Number(b.dataset.buy));if(!p)return;
+ const gameId=prompt("اكتب Player ID الخاص بفري فاير:");if(!gameId)return;const gameName=prompt("اكتب اسم الحساب داخل اللعبة:");if(!gameName)return;
+ const arr=get("orders");const order={id:Date.now(),phone:currentCustomer.phone,customer:currentCustomer.name,gameId,gameName,product:p.name,price:p.price,status:"pending",created:new Date().toISOString()};arr.unshift(order);put("orders",arr);alert("تم تسجيل طلبك محلياً برقم "+order.id);showCustomerTab("done");};
+$("customerLogout").onclick=()=>logout();
+function logout(){currentCustomer=null;currentDeveloper=null;$("customerArea").classList.add("hidden");$("developerArea").classList.add("hidden");$("authPanel").classList.remove("hidden");$("hero").classList.remove("hidden");$("bottomNav").classList.add("hidden");window.scrollTo(0,0)}
+$("developerLogout").onclick=logout;
+function showDeveloperTab(tab){
+ const primary=currentDeveloper.role==="primary";
+ document.querySelectorAll("[data-dtab]").forEach(b=>{b.classList.toggle("hidden",!primary&&["developers","settings"].includes(b.dataset.dtab));b.classList.toggle("active",b.dataset.dtab===tab)});
+ const panel=$("developerPanel"),orders=get("orders"),users=get("users"),ps=products();
+ if(tab==="orders"){
+  panel.innerHTML='<div class="panel-head"><h2>طلبات الشحن</h2><span class="pill">'+orders.length+' طلب</span></div>'+(orders.length?orders.map(o=>`<div class="order"><div class="order-top"><strong>طلب #${o.id}</strong><span class="pill">${orderStatus(o.status)}</span></div><p>${esc(o.customer)} • ${esc(o.product)} • ${o.price} ج</p><p class="small muted">واتساب: ${esc(o.phone)} • ID: ${esc(o.gameId)} • ${esc(o.gameName)}</p><div class="field"><label>صورة إثبات الشحن (مطلوبة لإتمام الطلب)</label><input type="file" accept="image/png,image/jpeg,image/webp" id="proof${o.id}"></div><div class="field"><label>رسالة للعميل</label><input id="proofNote${o.id}" value="تم شحن طلبك بنجاح."></div><div class="row"><button class="btn btn-main btn-small" data-status="${o.id}|done">رفع الإثبات وإتمام الشحن</button><button class="btn btn-danger btn-small" data-status="${o.id}|failed">رفض الطلب</button><button class="btn btn-soft btn-small" data-status="${o.id}|pending">قيد المراجعة</button></div></div>`).join(""):'<div class="empty">لا توجد طلبات بعد.</div>');
+ }else if(tab==="products"){
+  panel.innerHTML='<div class="panel-head"><h2>إدارة الأسعار والباقات</h2></div>'+ps.map(p=>`<div class="product"><div class="product-info"><strong>${esc(p.name)}</strong><small>${p.category} • حد الطلب: ${p.purchaseLimit||1}</small></div><span class="price">${p.price} ج</span><button class="btn btn-soft btn-small" data-edit="${p.id}">تعديل</button></div>`).join("")+`<hr style="border-color:#214d35;margin:18px 0"><h3 style="font-size:14px">إضافة باقة جديدة</h3><div class="field"><label>اسم الباقة</label><input id="newProductName" placeholder="مثلاً: 400 جوهرة"></div><div class="row"><div class="field"><label>القسم</label><select id="newProductCategory"><option value="gems">الجواهر</option><option value="memberships">العضويات</option><option value="upgrade">حزم الترقية</option><option value="account">خدمات الحساب</option></select></div><div class="field"><label>السعر بالجنيه</label><input id="newProductPrice" type="number" min="1" placeholder="السعر"></div></div><div class="row"><div class="field"><label>عدد مرات الشراء المسموح</label><input id="newProductLimit" type="number" min="1" value="1"></div><div class="field"><label>صورة الباقة (اختياري)</label><input id="newProductImage" type="file" accept="image/*"></div></div><button class="btn btn-main" id="createProduct">إضافة الباقة</button><div class="notice">تقدر تضيف الباقات وتحدد السعر والحد الأقصى للشراء وترفع صورة. النسخة المحلية تحفظ التعديل على نفس الجهاز فقط.</div>`;
+ }else if(tab==="customers"){
+  panel.innerHTML='<h2>العملاء ('+users.length+')</h2>'+(users.length?users.map(u=>`<div class="order"><b>${esc(u.name)}</b><p class="small">${esc(u.phone)} • ${esc(u.email)}</p><p class="small">Free Fire ID: ${esc(u.gameId)}</p></div>`).join(""):'<div class="empty">لا يوجد عملاء مسجلون.</div>');
+ }else if(tab==="support"){
+  const ss=get("support");panel.innerHTML='<h2>رسائل مركز الدعم</h2>'+(ss.length?ss.map(s=>`<div class="order"><b>${esc(s.subject)} — ${esc(s.name)}</b><p class="small">${esc(s.body)}</p><p class="small muted">${esc(s.phone)}</p><textarea id="reply${s.id}" placeholder="اكتب رد الإدارة">${esc(s.reply||"")}</textarea><button class="btn btn-main btn-small" data-reply="${s.id}">حفظ الرد</button></div>`).join(""):'<div class="empty">لا توجد رسائل.</div>');
+ }else if(tab==="developers"){
+  if(!primary){panel.innerHTML='<div class="notice">هذه الصلاحية للمطور الأساسي فقط.</div>';return}
+  panel.innerHTML='<h2>إدارة المطورين</h2>'+Object.entries(DEMO_ACCOUNTS).filter(([id])=>id!=="999999"&&!get("disabledDevs",[]).includes(id)).map(([id,a])=>`<div class="order"><b>${a.name}</b><p class="small">حساب مطور فعّال</p><button class="btn btn-danger btn-small" data-disable="${id}">تعطيل الحساب</button></div>`).join("")+'<div class="notice">بيانات الدخول لا تظهر هنا. هذه حسابات تجريبية محلية وليست حسابات إنتاج.</div>';
+ }else if(tab==="settings"){
+  panel.innerHTML='<h2>إعدادات المتجر</h2><div class="field"><label>اسم المتجر</label><input id="shopName" value="RYOMEN STORE"></div><div class="field"><label>رسالة الدفع اليدوي</label><textarea id="payNote">'+esc(get("payNote","تواصل مع الإدارة لتأكيد وسيلة الدفع قبل التحويل."))+'</textarea></div><button class="btn btn-main" id="saveSettings">حفظ الإعدادات</button>';
+ }
+}
+$("developerTabs").onclick=e=>{const b=e.target.closest("[data-dtab]");if(b)showDeveloperTab(b.dataset.dtab)};
+$("developerPanel").onclick=e=>{
+ const s=e.target.closest("[data-status]");if(s){const [id,status]=s.dataset.status.split("|");const arr=get("orders");const o=arr.find(x=>x.id===Number(id));if(o){if(status==="done"){const file=$("proof"+id)?.files?.[0];if(!file)return alert("ارفع صورة إثبات الشحن أولاً");if(!["image/png","image/jpeg","image/webp"].includes(file.type)||file.size>700000)return alert("الصورة يجب أن تكون PNG أو JPG أو WEBP وأقل من 700KB");const reader=new FileReader();reader.onload=()=>{o.shipmentProof=reader.result;o.shipmentMessage=$("proofNote"+id).value||"تم شحن طلبك بنجاح.";o.status="done";put("orders",arr);showDeveloperTab("orders");alert("تم حفظ إثبات الشحن محلياً")};reader.readAsDataURL(file);return;}o.status=status;if(status!=="done"){delete o.shipmentProof;delete o.shipmentMessage;}put("orders",arr);showDeveloperTab("orders")}return}
+ const create=e.target.closest("#createProduct");if(create){const name=$("newProductName").value.trim(),price=Number($("newProductPrice").value),category=$("newProductCategory").value,limit=Math.max(1,Number($("newProductLimit").value||1)),file=$("newProductImage").files[0];if(!name||!Number.isFinite(price)||price<=0){alert("اكتب اسم الباقة وسعر صحيح");return}const saveProduct=imageData=>{const arr=products();arr.push({id:Date.now(),name,price,category,enabled:true,icon:category==="memberships"?"👑":category==="account"?"🛠":"💎",purchaseLimit:limit,imageData:imageData||""});put("products",arr);showDeveloperTab("products")};if(file){if(file.size>700000){alert("حجم الصورة يجب أن يكون أقل من 700 كيلوبايت");return}const reader=new FileReader();reader.onload=()=>saveProduct(reader.result);reader.readAsDataURL(file)}else saveProduct("");return}
+ const edit=e.target.closest("[data-edit]");if(edit){const arr=products(),p=arr.find(x=>x.id===Number(edit.dataset.edit));const val=prompt("السعر الجديد بالجنيه:",p.price);if(val!==null&&Number.isFinite(Number(val))&&Number(val)>0){p.price=Number(val);const lim=prompt("حد مرات الشراء لكل عميل:",p.purchaseLimit||1);if(lim!==null&&Number(lim)>0)p.purchaseLimit=Number(lim);put("products",arr);showDeveloperTab("products")}return}
+ const dis=e.target.closest("[data-disable]");if(dis){const id=dis.dataset.disable;if(confirm("تعطيل هذا المطور على هذا الجهاز؟")){put("disabledDevs",[...get("disabledDevs",[]),id]);showDeveloperTab("developers")}return}
+ const rep=e.target.closest("[data-reply]");if(rep){const arr=get("support"),s=arr.find(x=>x.id===Number(rep.dataset.reply));if(s){s.reply=$("reply"+s.id).value;put("support",arr);showDeveloperTab("support")}return}
+ if(e.target.id==="saveSettings"){put("payNote",$("payNote").value);alert("تم حفظ الإعدادات محلياً")}
+};
+</script></body></html>
